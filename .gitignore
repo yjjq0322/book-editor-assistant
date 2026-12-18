@@ -1,0 +1,15 @@
+# === 本地私有数据 ===
+# 项目定位为「本地私有版」，README 明确书稿数据不出机器。
+# 以下目录含真实项目台账、导入的书稿原件与标注导出结果，禁止上传。
+data/
+exports/
+knowledge/sensitive-words.txt
+
+# === 运行时 / 系统生成文件 ===
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+
+# 注：server.py 启动时会自动创建 data/ 与 knowledge/ 目录，
+# 词表文件缺失时返回空列表，故排除上述文件不影响克隆后启动。
